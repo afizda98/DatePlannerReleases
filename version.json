@@ -1,0 +1,11 @@
+﻿{
+  "version": "1.0.0",
+  "release_date": "14 Des 2026",
+  "size_label": "Paket APK",
+  "highlights": [
+    "Rilis awal Date Planner dengan Supabase PostgreSQL Live & Realtime.",
+    "Kolaborasi berdua, Smart Edit Lock, Dual Approval, dan Notifikasi Kesepakatan."
+  ],
+  "apk_url": "",
+  "release_url": "https://github.com/afizda98/DatePlannerReleases/releases"
+}
